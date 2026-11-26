@@ -39,11 +39,7 @@
     <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img
-            src="{{ asset('assets/img/logo/logo.png') }}"
-            alt="logixs - transport & logistics"
-            title="logixs - transport & logistics"
-          />
+          <img src="{{ asset('assets/img/logo/logo.png') }}" alt="AntriSawit" style="max-height: 45px; width: auto;">
         </a>
         <button
           class="navbar-toggler"
@@ -74,6 +70,10 @@
             <li class="nav-item">
               <a class="nav-link" href="service.html">Services</a>
             </li>
+            <li class="nav-item">
+    <a class="nav-link" href="{{ route('login') }}">Login</a>
+</li>
+
           </ul>
         </div>
       </div>
