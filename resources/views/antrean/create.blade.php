@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
 @extends('layouts.app')
 
 @section('content')
@@ -27,6 +30,8 @@
     </div>
 </div>
 @endsection
+<<<<<<< HEAD
+=======
 =======
 <!DOCTYPE html>
 <html lang="id">
@@ -193,3 +198,4 @@
 </body>
 </html>
 >>>>>>> 3463fd6 (Instalasi project, penerapan template logistik, dan CRUD antrean sawit)
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
