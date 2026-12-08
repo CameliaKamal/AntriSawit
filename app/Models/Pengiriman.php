@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Pengiriman extends Model
 {
+<<<<<<< HEAD
     protected $table = 'pengirimans';
 
     protected $fillable = [
@@ -28,3 +29,14 @@ class Pengiriman extends Model
         return $this->belongsTo(Sopir::class);
     }
 }
+=======
+    protected $fillable = [
+        'nomor_antrean',
+        'nama_sopir',
+        'no_polisi',
+        'jenis_kendaraan',
+        'perkiraan_berat',
+        'status',
+    ];
+}
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f

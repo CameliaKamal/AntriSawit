@@ -9,7 +9,11 @@
       href="{{ asset('assets/img/logo/logo-icon.png') }}"
       type="image/x-icon"
     />
+<<<<<<< HEAD
     <title>AntriSawit - transport & logistics</title>
+=======
+    <title>logixs - transport & logistics</title>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 <!-- font-awesome/6.2.1 -->
         <!-- font-awesome/6.2.1 -->
     <link
@@ -38,10 +42,20 @@
     <!-- navbar section start -->
     <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
       <div class="container">
+<<<<<<< HEAD
         <a href="{{ route('home') }}" style="display: flex; align-items: center; text-decoration: none;">
     <img src="{{ asset('assets/img/logo/logo-icon.png') }}" alt="AntriSawit" style="height: 40px; margin-right: 10px;">
     <span style="font-weight: 700; font-size: 20px; color: #1e293b;">AntriSawit</span>
 </a>
+=======
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="{{ asset('assets/img/logo/logo.png') }}"
+            alt="logixs - transport & logistics"
+            title="logixs - transport & logistics"
+          />
+        </a>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
         <button
           class="navbar-toggler"
           type="button"
@@ -55,6 +69,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+<<<<<<< HEAD
             
     @guest
     <div style="display: flex; align-items: center; gap: 22px;">
@@ -94,6 +109,24 @@
 @endauth
 
 
+=======
+            <li class="nav-item">
+  <a class="nav-link {{ request()->is('/') ? 'active fw-bold' : '' }}" href="{{ url('/') }}">Home</a>
+</li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+  <a class="nav-link {{ request()->is('antrean*') ? 'active fw-bold' : '' }}" href="{{ route('antrean.index') }}">Antrean</a>
+</li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="service.html">Services</a>
+            </li>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
           </ul>
         </div>
       </div>
@@ -119,7 +152,11 @@
               class="display-1 fw-bold wow fadeInDown"
               style="visibility: visible; animation-name: fadeInDown"
             >
+<<<<<<< HEAD
               Sistem Antrian Pengiriman <br />TBS ke Pabrik Kelapa Sawit
+=======
+              We’re Global <br />Logistics Partners
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
             </h2>
             <p
               class="wow fadeInUp"
@@ -130,7 +167,12 @@
                 animation-name: fadeInUp;
               "
             >
+<<<<<<< HEAD
               Atur jadwal pengiriman, dapatkan nomor antrian otomatis, dan pantau posisi antrean truk secara real-time untuk mencegah penumpukan kendaraan dan menjaga mutu buah.
+=======
+              There are many of passages of lorem Ipsum, but the majori <br />
+              have suffered alteration in some form.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
             </p>
             <button
               class="btn primary-btn wow fadeInLeft"
@@ -341,24 +383,44 @@
     </div>
     <!-- service section end -->
     <!-- about section start -->
+<<<<<<< HEAD
 <section id="about" style="scroll-margin-top: 90px;" class="about-section">
+=======
+    <section class="about-section">
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
       <div class="container">
         <div class="row">
           <div class="col-md-6 order-2">
             <div class="about-content">
               <div class="about-info p-5">
                 <div class="sec-title">
+<<<<<<< HEAD
                   <h3 class="sub-title">WELCOME TO ANTRISAWIT</h3>
                   <h2>Solusi Digitalisasi Antrean Bongkar Muat PKS</h2>
                 </div>
 
                 <p class="mb-3">
                   Menggantikan pencatatan manual di pos pabrik agar urutan bongkar muat lebih adil, transparan, dan mengurangi risiko TBS menginap (restan) yang menurunkan rendemen minyak sawit.
+=======
+                  <h3 class="sub-title">WELCOME TO LOGIXS</h3>
+                  <h2>Providing full range of transportation</h2>
+                </div>
+
+                <p class="mb-3">
+                  It is a long established fact that a reader will be distracted
+                  by the readable content of a page when looking at its layout.
+                  The point of using Lorem Ipsum is that it has a more-or-less
+                  normal distribution
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </p>
                 <blockquote class="blockquote mb-4">
                   <p>
                     You can simplifying your freight & logistics needs with a
+<<<<<<< HEAD
                     personal approach on AntriSawit company.
+=======
+                    personal approach on logixs company.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                   </p>
                 </blockquote>
 
@@ -426,9 +488,15 @@
         <div class="sec-title text-center">
           <h3 class="sub-title">HOW WE WORK</h3>
           <h2>
+<<<<<<< HEAD
             Pengiriman TBS ke Pabrik
             <br />
             lebih tertib & transparan
+=======
+            We aim to contribute well to
+            <br />
+            your company
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
           </h2>
         </div>
 
@@ -444,9 +512,16 @@
                   <div class="work-card-icon">
                     <i class="fa-solid fa-box"></i>
                   </div>
+<<<<<<< HEAD
                   <h4>Registrasi & Data Armada</h4>
                   <p>
                     Pemasok mendaftarkan akun beserta data sopir dan nomor polisi kendaraan.
+=======
+                  <h4>Replenishment and Picking</h4>
+                  <p>
+                    Dolores molestias excepturi occaecati cupiditated non
+                    provident quas.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                   </p>
                 </div>
                 <a href="#" class="work-btn">
@@ -475,9 +550,16 @@
                   <div class="work-card-icon">
                     <i class="fa-solid fa-box"></i>
                   </div>
+<<<<<<< HEAD
                   <h4>Ambil Nomor Antrian</h4>
                   <p>
                     Input rencana pengiriman dan perkiraan berat TBS untuk mendapat nomor antrian otomatis.
+=======
+                  <h4>Warehousing Operation</h4>
+                  <p>
+                    Dolores molestias excepturi occaecati cupiditated non
+                    provident quas.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                   </p>
                 </div>
                 <a href="#" class="work-btn">
@@ -506,9 +588,16 @@
                   <div class="work-card-icon">
                     <i class="fa-solid fa-box"></i>
                   </div>
+<<<<<<< HEAD
                   <h4>Pemanggilan Real-Time</h4>
                   <p>
                     Pantau antrean aktif dengan status jelas (Menunggu, Dipanggil, Diproses).
+=======
+                  <h4>Packaging and Distribution</h4>
+                  <p>
+                    Dolores molestias excepturi occaecati cupiditated non
+                    provident quas.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                   </p>
                 </div>
                 <a href="#" class="work-btn">
@@ -537,9 +626,16 @@
                   <div class="work-card-icon">
                     <i class="fa-solid fa-box"></i>
                   </div>
+<<<<<<< HEAD
                   <h4>Penimbangan & Rekap</h4>
                   <p>
                     Pencatatan berat bermuatan dan berat kosong untuk menghitung berat bersih TBS secara akurat.
+=======
+                  <h4>Transportation Process</h4>
+                  <p>
+                    Dolores molestias excepturi occaecati cupiditated non
+                    provident quas.
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                   </p>
                 </div>
                 <a href="#" class="work-btn">
@@ -562,15 +658,24 @@
       <div class="sec-bg py-5">
         <div class="sec-title text-center mt-5">
           <h2 class="text-white fw-bold">
+<<<<<<< HEAD
             Customers
             <br />
             trust our company
           </h2>
           <button class="btn primary-btn mt-5">DAFTAR PENGIRIMAN</button>
+=======
+            Hundreds of customers
+            <br />
+            trust our company
+          </h2>
+          <button class="btn primary-btn mt-5">Get a free Quote</button>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
         </div>
       </div>
       <div class="container fact-counter">
         <div class="row">
+<<<<<<< HEAD
           <div class="row">
     <!-- Kotak 1: Total Akun Pemasok -->
     <div class="col-12 col-md-4">
@@ -623,12 +728,335 @@
         <!-- single item end -->
     </div>
 </div>
+=======
+          <div class="col-12 col-md-4">
+            <!-- single item start -->
+            <div class="fact-card">
+              <div class="fact-icon-card">
+                <img src="{{ asset('assets/icons/funfact-1.png') }}" alt="" />
+              </div>
+              <div class="fact-card-body">
+                <div class="cont-box">
+                  <span id="counter">145</span>
+                </div>
+                <h4>Branches Across The World</h4>
+              </div>
+            </div>
+            <!-- single item end -->
+          </div>
+          <div class="col-12 col-md-4">
+            <!-- single item start -->
+            <div class="fact-card">
+              <div class="fact-icon-card">
+                <img src="{{ asset('assets/icons/funfact-2.png') }}" alt="" />
+              </div>
+              <div class="fact-card-body">
+                <div class="cont-box">
+                  <span id="counter2">26</span><span>K</span>
+                </div>
+                <h4>Parcel Delivered by Riders</h4>
+              </div>
+            </div>
+            <!-- single item end -->
+          </div>
+          <div class="col-12 col-md-4">
+            <!-- single item start -->
+            <div class="fact-card">
+              <div class="fact-icon-card">
+                <img src="{{ asset('assets/icons/funfact-1.png') }}" alt="" />
+              </div>
+              <div class="fact-card-body">
+                <div class="cont-box">
+                  <span id="counter3">78</span><span>K</span>
+                </div>
+                <h4>Tons of Products Transport</h4>
+              </div>
+            </div>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
             <!-- single item end -->
           </div>
         </div>
       </div>
     </section>
     <!-- fun fact section end -->
+<<<<<<< HEAD
+=======
+    <!-- projects section start -->
+    <section class="project-area py-5">
+      <div class="sec-title text-center w-50 mx-auto my-5">
+        <h3 class="sub-title">CHECK OUR WORK</h3>
+        <h2 class="">Explore recent projects</h2>
+      </div>
+      <div class="container-fluid">
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <!-- single item start  -->
+              <div class="project-block">
+                <div class="inner-box">
+                  <div class="image-box">
+                    <figure class="image">
+                      <a
+                        href="{{ asset('assets/img/project/project-1.jpg') }}"
+                        class="lightbox-image"
+                      >
+                        <img src="{{ asset('assets/img/project/project-1.jpg') }}" alt="" />
+                      </a>
+                    </figure>
+                  </div>
+                  <div class="content-box">
+                    <div class="inner">
+                      <span class="title">Project 01</span>
+                      <h4>
+                        <a href="#">Shipment Monitoring</a>
+                      </h4>
+                      <a href="#" class="icon">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- single item end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single item start  -->
+              <div class="project-block">
+                <div class="inner-box">
+                  <div class="image-box">
+                    <figure class="image">
+                      <a
+                        href="{{ asset('assets/img/project/project-2.jpg') }}"
+                        class="lightbox-image"
+                      >
+                        <img src="{{ asset('assets/img/project/project-2.jpg') }}" alt="" />
+                      </a>
+                    </figure>
+                  </div>
+                  <div class="content-box">
+                    <div class="inner">
+                      <span class="title">Project 02</span>
+                      <h4>
+                        <a href="#">Shipment Monitoring</a>
+                      </h4>
+                      <a href="#" class="icon">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- single item end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single item start  -->
+              <div class="project-block">
+                <div class="inner-box">
+                  <div class="image-box">
+                    <figure class="image">
+                      <a
+                        href="{{ asset('assets/img/project/project-3.jpg') }}"
+                        class="lightbox-image"
+                      >
+                        <img src="{{ asset('assets/img/project/project-3.jpg') }}" alt="" />
+                      </a>
+                    </figure>
+                  </div>
+                  <div class="content-box">
+                    <div class="inner">
+                      <span class="title">Project 03</span>
+                      <h4>
+                        <a href="#">Shipment Monitoring</a>
+                      </h4>
+                      <a href="#" class="icon">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- single item end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single item start  -->
+              <div class="project-block">
+                <div class="inner-box">
+                  <div class="image-box">
+                    <figure class="image">
+                      <a
+                        href="{{ asset('assets/img/project/project-4.jpg') }}"
+                        class="lightbox-image"
+                      >
+                        <img src="{{ asset('assets/img/project/project-4.jpg') }}" alt="" />
+                      </a>
+                    </figure>
+                  </div>
+                  <div class="content-box">
+                    <div class="inner">
+                      <span class="title">Project 04</span>
+                      <h4>
+                        <a href="#">Shipment Monitoring</a>
+                      </h4>
+                      <a href="#" class="icon">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- single item end  -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- projects section end -->
+    <!-- team Section start -->
+    <section class="team-section py-5">
+      <div class="container">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="card">
+                <img
+                  src="{{ asset('assets/img/customer/Ripon.jpg') }}"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Ripon Hossain Shuvo</h5>
+                  <h5 class="designation">Software Engineer</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card's content.
+                  </p>
+                  <ul class="social-link">
+                    <li>
+                      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-brands fa-square-facebook"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="card">
+                <img
+                  src="{{ asset('assets/img/customer/customer.jpg') }}"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Ripon</h5>
+                  <h5 class="designation">CEO</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card's content.
+                  </p>
+                  <ul class="social-link">
+                    <li>
+                      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-brands fa-square-facebook"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="card">
+                <img
+                  src="{{ asset('assets/img/customer/testi-thumb-1.jpg') }}"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Hossain</h5>
+                  <h5 class="designation">Founder</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card's content.
+                  </p>
+                  <ul class="social-link">
+                    <li>
+                      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-brands fa-square-facebook"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="card">
+                <img
+                  src="{{ asset('assets/img/customer/testi-thumb-2.jpg') }}"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Shuvo</h5>
+                  <h5 class="designation">ceo of sarkar group</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card's content.
+                  </p>
+                  <ul class="social-link">
+                    <li>
+                      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"
+                        ><i class="fa-brands fa-square-facebook"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- single card end  -->
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
             </div>
           </div>
         </div>
@@ -643,17 +1071,29 @@
             <div class="faqs-content">
               <div class="faqs-info">
                 <div class="sec-title">
+<<<<<<< HEAD
                   <h3 class="sub-title">PERTANYAAN UMUM (FAQ)</h3>
                   <h2>Informasi penting seputar
                     <br />antrean pengiriman TBS</h2>
+=======
+                  <h3 class="sub-title">FREQUENTLY ASKED QUESTIONS</h3>
+                  <h2>Things you need to know and we know your’s</h2>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </div>
                 <!-- single faq item start  -->
                 <div class="faq-block">
                   <div class="faq-content">
                     <i class="faq-icon fa-solid fa-arrow-right"></i>
+<<<<<<< HEAD
                     <h4>Urutan Bongkar Muat Adil</h4>
                     <p>
                       Antrean diproses berurutan sesuai nomor tiket digital yang diterbitkan sistem saat pendaftaran.
+=======
+                    <h4>Donec Quis felis Commodo</h4>
+                    <p>
+                      Lorem ipsum is simply free text dolor sit amet, passage of
+                      consectetur notted
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                     </p>
                   </div>
                 </div>
@@ -662,9 +1102,16 @@
                 <div class="faq-block">
                   <div class="faq-content">
                     <i class="faq-icon fa-solid fa-arrow-right"></i>
+<<<<<<< HEAD
                     <h4>Cegah TBS Menginap (Restan)</h4>
                     <p>
                       Jadwal kedatangan terukur membantu menjaga kesegaran buah dan kualitas rendemen minyak sawit.
+=======
+                    <h4>Donec Quis felis Commodo</h4>
+                    <p>
+                      Lorem ipsum is simply free text dolor sit amet, passage of
+                      consectetur notted
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                     </p>
                   </div>
                 </div>
@@ -673,6 +1120,7 @@
             </div>
           </div>
           <div class="col-md-5">
+<<<<<<< HEAD
             <div class="faq-box-modern">
     <style>
         .faq-item-native {
@@ -742,6 +1190,108 @@
         <p>Petugas pabrik mencatat berat kendaraan saat bermuatan penuh dan berat kendaraan kosong setelah bongkar muat untuk menghitung berat bersih (netto) TBS secara otomatis dan transparan.</p>
     </details>
 </div>
+=======
+            <div
+              class="faqs-accordion shadow wow fadeInRight animated"
+              style="visibility: visible; animation-name: fadeInRight"
+            >
+              <div class="accordion" id="accordionPanelsStayOpenExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#panelsStayOpen-collapseOne"
+                      aria-expanded="true"
+                      aria-controls="panelsStayOpen-collapseOne"
+                    >
+                      What warranties do I have for shipment?
+                    </button>
+                  </h2>
+                  <div
+                    id="panelsStayOpen-collapseOne"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="panelsStayOpen-headingOne"
+                  >
+                    <div class="accordion-body">
+                      There are many variations of passages of available, but
+                      the majority have suffered alteration in some form.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#panelsStayOpen-collapseTwo"
+                      aria-expanded="false"
+                      aria-controls="panelsStayOpen-collapseTwo"
+                    >
+                      What is included in your services?
+                    </button>
+                  </h2>
+                  <div
+                    id="panelsStayOpen-collapseTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="panelsStayOpen-headingTwo"
+                  >
+                    <div class="accordion-body">
+                      There are many variations of passages of available, but
+                      the majority have suffered alteration in some form.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#panelsStayOpen-collapseThree"
+                      aria-expanded="false"
+                      aria-controls="panelsStayOpen-collapseThree"
+                    >
+                      What are the payment methods?
+                    </button>
+                  </h2>
+                  <div
+                    id="panelsStayOpen-collapseThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="panelsStayOpen-headingThree"
+                  >
+                    <div class="accordion-body">
+                      There are many variations of passages of available, but
+                      the majority have suffered alteration in some form.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="panelsStayOpen-headingFour">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#panelsStayOpen-collapseFour"
+                      aria-expanded="false"
+                      aria-controls="panelsStayOpen-collapseFour"
+                    >
+                      How fast I get my order?
+                    </button>
+                  </h2>
+                  <div
+                    id="panelsStayOpen-collapseFour"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="panelsStayOpen-headingFour"
+                  >
+                    <div class="accordion-body">
+                      There are many variations of passages of available, but
+                      the majority have suffered alteration in some form.
+                    </div>
+                  </div>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </div>
               </div>
             </div>
@@ -750,6 +1300,236 @@
       </div>
     </section>
     <!-- faqs Section end -->
+<<<<<<< HEAD
+=======
+    <!-- quote Section start -->
+    <section class="container py-5">
+      <div class="quote py-5">
+        <div class="row">
+          <div class="col-md-9">
+            <div
+              class="quote-form wow fadeInUp animated"
+              style="visibility: visible; animation-name: fadeInUp"
+            >
+              <h4>Request a quote</h4>
+              <form class="row gy-5">
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label"
+                    >ORIGIN COUNTRY</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>India</option>
+                    <option>Bangladesh</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label"
+                    >CITY</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label">
+                    PACKAGE TYPE</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label"
+                    >DESTINATION COUNTRY</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label"
+                    >CITY</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="validationDefault04" class="form-label"
+                    >QUANTITY</label
+                  >
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="validationDefault04" class="form-label"
+                    >FREIGHT TYPE
+                  </label>
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="validationDefault04" class="form-label"
+                    >SHIPPING TYPE
+                  </label>
+                  <select class="form-select" id="validationDefault04" required>
+                    <option selected disabled value="">Choose...</option>
+                    <option>...</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <button class="btn primary-btn">Discover more</button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-md-3 py-5">
+            <div class="quote-content">
+              <div class="quote-youtube-btn">
+                <div class="wrapper">
+                  <div class="video-main">
+                    <div class="promo-video">
+                      <div class="waves-block">
+                        <div class="waves wave-1"></div>
+                        <div class="waves wave-2"></div>
+                        <div class="waves wave-3"></div>
+                      </div>
+                    </div>
+                    <a
+                      href="https://www.youtube.com/"
+                      target="_blank"
+                      class="video"
+                      ><i class="fa fa-play"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <div class="logo-icon">
+                <img src="{{ asset('assets/img/logo/logo-icon.png') }}" alt="" />
+              </div>
+              <p>5 Mins video</p>
+              <h2>
+                We’re offering total transport coverage and flexibility in our
+                imports & exports
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- quote Section end -->
+    <!-- Client Section start -->
+    <section class="client py-5">
+      <div class="container py-5">
+        <div class="swiper client">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+            <div class="swiper-slide">
+              <!-- single card start  -->
+              <div class="client-box">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <img
+                    src="{{ asset('assets/img/clients/client.png') }}"
+                    class="img-fluid"
+                    alt="..."
+                  />
+                </a>
+              </div>
+              <!-- single card end  -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Client Section end -->
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
     <!-- call-to-action Section start -->
     <section class="call-to-action">
       <div class="container">
@@ -770,18 +1550,85 @@
       </div>
     </section>
     <!-- call-to-action Section end -->
+<<<<<<< HEAD
     <!-- footer Section start -->
 <footer id="contact" class="footer-section">
+=======
+     <div class="container my-5 py-5">
+        @yield('content')
+    </div>
+    <!-- footer Section start -->
+    <footer>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
       <div class="big-footer">
         <div class="container">
           <div class="row">
             <div class="col-md-4 p-3">
               <img class="img-fluid" src="{{ asset('assets/img/logo/logo-2.png') }}" alt="" />
               <p>
+<<<<<<< HEAD
                 Sistem digital manajemen antrean dan penimbangan Tandan Buah Segar (TBS) kelapa sawit untuk distribusi yang lebih tertib, cepat, dan transparan.
               </p>
                 </div>
               </form>
+=======
+                Desires to obtain pain of itself, because it is pain, but
+                occasionally circumstances.
+              </p>
+              <form action="" method="post" class="footer-from">
+                <div class="input-group mb-3">
+                  <input
+                    type="text"
+                    class="form-control p-3"
+                    placeholder="Email Address"
+                    aria-label="Email Address"
+                    aria-describedby="button-addon2"
+                  />
+
+                  <button
+                    type="button"
+                    id="button-addon2"
+                    class="btn primary-btn"
+                  >
+                    Go
+                  </button>
+                </div>
+              </form>
+              <ul class="social-link">
+                <li>
+                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-3 offset-lg-1">
+              <h5>Explore</h5>
+              <ul class="user-link">
+                <li>
+                  <a href="#">About Company</a>
+                </li>
+                <li>
+                  <a href="#">Pricing Plan</a>
+                </li>
+                <li>
+                  <a href="#">Request a Quote</a>
+                </li>
+                <li>
+                  <a href="#">Packaging</a>
+                </li>
+                <li>
+                  <a href="#">Contact</a>
+                </li>
+              </ul>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
             </div>
             <div class="col-md-4">
               <h5>Contact</h5>
@@ -789,19 +1636,31 @@
                 <li>
                   <i class="fa-solid fa-square-phone-flip"></i>
                   <strong>Phone</strong>
+<<<<<<< HEAD
                   <a href="tel:+6281266648201">+62 812 6664 8201</a>
                   <br> <a href="tel:+6281266648201">+62 812 6664 8201</a>
+=======
+                  <a href="tel:+8801777361861">+8801777361861</a>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </li>
                 <li>
                   <i class="fa-solid fa-envelope"></i>
                   <strong>Email</strong>
+<<<<<<< HEAD
                   <a href="camelia25ti@mahasiswa.pcr.ac.id">camelia25ti@mahasiswa.pcr.ac.id</a>
                   <br> <a href="suci25ti@mahasiswa.pcr.ac.id">suci25ti@mahasiswa.pcr.ac.id</a>
+=======
+                  <a href="mailto:rhshuvo121@gmail.com">rhshuvo121@gmail.com</a>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </li>
                 <li>
                   <i class="fa-solid fa-map-location"></i>
                   <strong>Address</strong>
+<<<<<<< HEAD
                   <p>Umban Sari, Rumbai, Riau</p>
+=======
+                  <p>Saturia,Manikganj,Dhaka,Bangladesh</p>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
                 </li>
                 <li>
                   <i class="fa-solid fa-clock"></i>
@@ -817,7 +1676,11 @@
       <div class="footer-bottom text-center">
         <div class="container">
           <div class="copyright-text">
+<<<<<<< HEAD
             <p>© Copyright 2026 by <a href="index.html">AntriSawit</a></p>
+=======
+            <p>© Copyright 2022 by <a href="index.html">Logixs</a></p>
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
           </div>
         </div>
       </div>
@@ -840,9 +1703,12 @@
     <script src="{{ asset('js/countMe.min.js') }}"></script>
     <!-- custome js -->
     <script src="{{ asset('js/apps.js') }}"></script>
+<<<<<<< HEAD
     <script src="{{ asset('assets/js/bootstrap.bundle.min.js') }}"></script>
 <!-- Atau jika file lokal tidak ada, gunakan CDN ini: -->
 <script src="https://jsdelivr.net"></script>
 
+=======
+>>>>>>> 6a97e5763fcb021da81a9dedc55ed3a89c234e6f
   </body>
 </html>
