@@ -69,8 +69,14 @@
     <a href="#" class="btn-social bg-yahoo">
         <span style="width:24px; font-weight:bold; font-size:15px;">Y</span>
         <span class="sep">|</span>
-        <span class="text">Login dengan Yahoo</span>
+                <span class="text">Login dengan Yahoo</span>
     </a>
+
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="{{ url('/') }}" style="color: #555555; text-decoration: none; font-size: 14px; font-weight: 500;">
+            &larr; Kembali ke Beranda
+        </a>
+    </div>
 </div>
 
 <script>
@@ -79,4 +85,5 @@
         input.type = input.type === 'password' ? 'text' : 'password';
     }
 </script>
+
 @endsection
