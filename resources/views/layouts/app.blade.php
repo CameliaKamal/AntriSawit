@@ -679,7 +679,7 @@
                   <i class="fa-solid fa-square-phone-flip"></i>
                   <strong>Phone</strong>
                   <a href="tel:+6281266648201">+62 812 6664 8201</a>
-                  <br> <a href="tel:+6281266648201">+62 812 6664 8201</a>
+                  <br> <a href="tel:+6281266648201">+62 82316327679</a>
                 </li>
                 <li>
                   <i class="fa-solid fa-envelope"></i>
@@ -690,7 +690,7 @@
                 <li>
                   <i class="fa-solid fa-map-location"></i>
                   <strong>Address</strong>
-                  <p>Saturia,Manikganj,Dhaka,Bangladesh</p>
+                  <p>Rumbai, Pekanbaru, Riau</p>
                 </li>
                 <li>
                   <i class="fa-solid fa-clock"></i>
