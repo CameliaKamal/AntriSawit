@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\User;
 use App\Models\Sopir;
 use App\Models\Pengiriman;
+use App\Models\Laporan;
 use Illuminate\Http\Request;
 
 class AdminController extends Controller
@@ -12,10 +13,10 @@ class AdminController extends Controller
     // 1. Dashboard Ringkasan Antrian
     public function dashboard()
     {
-        $totalAntrian     = Pengiriman::whereDate('tanggal_pengiriman', today())->count();
-        $sedangMenunggu   = Pengiriman::where('status', 'menunggu')->count();
+        $totalAntrian      = Pengiriman::whereDate('tanggal_pengiriman', today())->count();
+        $sedangMenunggu    = Pengiriman::where('status', 'menunggu')->count();
         $pengirimanSelesai = Pengiriman::where('status', 'selesai')->count();
-        $antreanAktif     = Pengiriman::whereIn('status', ['menunggu', 'dipanggil', 'diproses'])
+        $antreanAktif      = Pengiriman::whereIn('status', ['menunggu', 'dipanggil', 'diproses'])
                                 ->orderBy('id', 'asc')
                                 ->get();
 
@@ -49,19 +50,18 @@ class AdminController extends Controller
     }
 
     public function sopirStore(Request $request)
-{
-    $request->validate([
-        'nama_sopir' => 'required|string|max:255',
-        'no_hp' => 'required|string|max:20',
-        'no_polisi' => 'required|string|max:20',
-        'jenis_kendaraan' => 'required|string|max:100',
-    ]);
+    {
+        $request->validate([
+            'nama_sopir'      => 'required|string|max:255',
+            'no_hp'           => 'required|string|max:20',
+            'no_polisi'       => 'required|string|max:20',
+            'jenis_kendaraan' => 'required|string|max:100',
+        ]);
 
-    Sopir::create($request->all());
+        Sopir::create($request->all());
 
-    return redirect()->route('admin.sopir.index')->with('success', 'Data sopir berhasil ditambahkan!');
-}
-
+        return redirect()->route('admin.sopir.index')->with('success', 'Data sopir berhasil ditambahkan!');
+    }
 
     public function sopirUpdate(Request $request, $id)
     {
@@ -82,64 +82,82 @@ class AdminController extends Controller
         Sopir::findOrFail($id)->delete();
         return back()->with('success', 'Data sopir berhasil dihapus.');
     }
-        // 4. Kelola Antrean (Status: menunggu, dipanggil, diproses)
+
+    // 4. Kelola Antrean (Status: menunggu, dipanggil, diproses)
     public function antreanIndex()
     {
         $antreans = Pengiriman::with('user')
             ->whereIn('status', ['menunggu', 'dipanggil', 'diproses'])
-            ->orderBy('tanggal_pengiriman', 'asc')
-            ->orderBy('id', 'asc')
+            ->orderBy('created_at', 'asc')
             ->get();
 
-        return view('admin.antrean.index', compact('antreans'));
+        $sopirs = Sopir::all();
+
+        return view('admin.antrean.index', compact('antreans', 'sopirs'));
     }
 
-    public function antreanUpdateStatus(Request $request, $id)
+    public function assignSopir(Request $request, $id)
+    {
+        $request->validate([
+            'sopir_id' => 'required|exists:sopirs,id',
+        ]);
+
+        $sopir = Sopir::findOrFail($request->sopir_id);
+        $pengiriman = Pengiriman::findOrFail($id);
+
+        $pengiriman->update([
+            'sopir_id'        => $sopir->id,
+            'nama_sopir'      => $sopir->nama_sopir,
+            'no_polisi'       => $sopir->no_polisi,
+            'jenis_kendaraan' => $sopir->jenis_kendaraan,
+        ]);
+
+        return redirect()->back()->with('success', 'Sopir ' . $sopir->nama_sopir . ' berhasil ditugaskan untuk antrean ' . $pengiriman->nomor_antrian);
+    }
+
+    public function updateStatusAntrean(Request $request, $id)
     {
         $request->validate([
             'status' => 'required|in:menunggu,dipanggil,diproses,selesai',
         ]);
 
         $pengiriman = Pengiriman::findOrFail($id);
-        $pengiriman->update(['status' => $request->status]);
+        $pengiriman->update([
+            'status' => $request->status,
+        ]);
 
-        return back()->with('success', "Status antrean {$pengiriman->nomor_antrian} diubah menjadi " . strtoupper($request->status) . ".");
+        return redirect()->back()->with('success', 'Status antrean ' . $pengiriman->nomor_antrian . ' berhasil diubah menjadi ' . ucfirst($request->status));
     }
 
-    // 5. Kelola Data Penimbangan (Hitung Berat Bersih TBS)
+    // 5. Kelola Data Penimbangan TBS
     public function penimbanganIndex()
     {
-        $pengirimans = Pengiriman::with('user')
-            ->whereIn('status', ['dipanggil', 'diproses', 'selesai'])
-            ->orderBy('id', 'desc')
+        $penimbangans = Pengiriman::with('user')
+            ->where('status', 'diproses')
+            ->orderBy('updated_at', 'asc')
             ->get();
 
-        return view('admin.penimbangan.index', compact('pengirimans'));
+        return view('admin.penimbangan.index', compact('penimbangans'));
     }
 
     public function penimbanganStore(Request $request, $id)
     {
         $request->validate([
-            'berat_bermuatan' => 'required|numeric|min:1',
-            'berat_kosong'    => 'required|numeric|min:0|lt:berat_bermuatan',
-        ], [
-            'berat_kosong.lt' => 'Berat kendaraan kosong harus lebih kecil dari berat bermuatan.',
+            'berat_bersih' => 'required|numeric|min:1',
         ]);
 
-        $pengiriman  = Pengiriman::findOrFail($id);
-        $beratBersih = $request->berat_bermuatan - $request->berat_kosong;
+        $pengiriman = Pengiriman::findOrFail($id);
 
         $pengiriman->update([
-            'berat_bermuatan' => $request->berat_bermuatan,
-            'berat_kosong'    => $request->berat_kosong,
-            'berat_bersih'    => $beratBersih,
-            'status'          => 'selesai', // Otomatis selesai setelah ditimbang
+            'berat_bersih' => $request->berat_bersih,
+            'status'       => 'selesai',
         ]);
 
-        return back()->with('success', "Penimbangan {$pengiriman->nomor_antrian} tersimpan. Berat bersih TBS: " . number_format($beratBersih, 0, ',', '.') . " Kg.");
+        return redirect()->route('admin.penimbangan.index')
+            ->with('success', 'Data penimbangan antrean ' . $pengiriman->nomor_antrian . ' berhasil disimpan! Berat Bersih TBS: ' . number_format($request->berat_bersih, 0, ',', '.') . ' Kg.');
     }
 
-    // 6. Riwayat Pengiriman (Yang Sudah Selesai)
+    // 6. Riwayat Pengiriman Selesai & Tempat Sampah (Soft Deletes)
     public function riwayatIndex()
     {
         $riwayats = Pengiriman::with('user')
@@ -147,7 +165,46 @@ class AdminController extends Controller
             ->orderBy('updated_at', 'desc')
             ->get();
 
-        return view('admin.riwayat.index', compact('riwayats'));
+        $jumlahSampah = Pengiriman::onlyTrashed()->count();
+
+        return view('admin.riwayat.index', compact('riwayats', 'jumlahSampah'));
+    }
+
+    public function riwayatDestroy($id)
+    {
+        $pengiriman = Pengiriman::findOrFail($id);
+        $pengiriman->delete();
+
+        return redirect()->route('admin.riwayat.index')
+            ->with('success', 'Data riwayat ' . $pengiriman->nomor_antrian . ' dipindahkan ke Tempat Sampah.');
+    }
+
+    public function riwayatTrash()
+    {
+        $sampahs = Pengiriman::onlyTrashed()
+            ->with('user')
+            ->orderBy('deleted_at', 'desc')
+            ->get();
+
+        return view('admin.riwayat.trash', compact('sampahs'));
+    }
+
+    public function riwayatRestore($id)
+    {
+        $pengiriman = Pengiriman::onlyTrashed()->findOrFail($id);
+        $pengiriman->restore();
+
+        return redirect()->route('admin.riwayat.trash')
+            ->with('success', 'Data riwayat ' . $pengiriman->nomor_antrian . ' berhasil dipulihkan!');
+    }
+
+    public function riwayatForceDelete($id)
+    {
+        $pengiriman = Pengiriman::onlyTrashed()->findOrFail($id);
+        $pengiriman->forceDelete();
+
+        return redirect()->route('admin.riwayat.trash')
+            ->with('success', 'Data riwayat ' . $pengiriman->nomor_antrian . ' berhasil dihapus permanen.');
     }
 
     // 7. Laporan Pengiriman (Filter Periode Tanggal)
@@ -162,11 +219,37 @@ class AdminController extends Controller
             ->orderBy('tanggal_pengiriman', 'asc')
             ->get();
 
-        $totalKendaraan  = $laporans->count();
+        $totalKendaraan   = $laporans->count();
         $totalBeratBersih = $laporans->sum('berat_bersih');
 
         return view('admin.laporan.index', compact(
             'laporans', 'tglMulai', 'tglSelesai', 'totalKendaraan', 'totalBeratBersih'
         ));
+    }
+
+    // 8. Kotak Masuk Laporan / Keluhan dari User (Pemasok)
+    public function keluhanIndex()
+    {
+        $keluhans = Laporan::with('user')
+            ->orderBy('created_at', 'desc')
+            ->get();
+
+        return view('admin.keluhan.index', compact('keluhans'));
+    }
+
+    public function keluhanBalas(Request $request, $id)
+    {
+        $request->validate([
+            'balasan_admin' => 'required|string',
+        ]);
+
+        $laporan = Laporan::findOrFail($id);
+        $laporan->update([
+            'balasan_admin' => $request->balasan_admin,
+            'status'        => 'dibalas',
+        ]);
+
+        return redirect()->route('admin.keluhan.index')
+            ->with('success', 'Balasan berhasil dikirim ke pemasok ' . ($laporan->user->name ?? ''));
     }
 }
